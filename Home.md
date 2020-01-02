@@ -33,7 +33,7 @@ The KiP 3.3 board is based on the [Microchip ATMega2560 ](https://www.microchip.
 
 
 ### All of the following driver carrier boards should work with the KiP board with minimal reconfiguration:
-![](https://i.imgur.com/0pysXjO.png)
+[![](https://i.imgur.com/0pysXjO.png)](https://www.pololu.com/category/120/stepper-motor-drivers)
 
 
 ***
