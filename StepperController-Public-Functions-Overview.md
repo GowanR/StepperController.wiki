@@ -73,7 +73,7 @@ This function will jog the motor target position by the number of specified revo
 ***
 
 ### `void setRange(float min, float max);`
-This sets software defined stops for the motor. It bounds the position of the motor to be within [min, max] when in all modes. The parameters are in revolutions and include sigh for direction of boundary.
+This sets software defined stops for the motor. It bounds the position of the motor to be within [min, max] when in all modes. The parameters are in revolutions and include sign for direction of boundary. If both the min and max of the range are zero, the range will be ignored and the range of operation will be infinite. 
 
 ***
 
