@@ -7,3 +7,8 @@ Currently, the source is composed of the following classes and purposes:
 - `KiP.h` - single header file encapsulates the functions for the HPE Compute Board.
 - `MotionProfile.h` - includes all of the experimental code for motion profile definitions
 - `StepperController.h` - all simple motor control functionality
+
+
+Board agnostic motor control documentation lives in the [Software section.](https://github.com/GowanR/StepperController/wiki/Software)
+
+Documentation pertaining to the latest revision of the AVR KiP board, KiP 3.3, is in the [Hardware section.](https://github.com/GowanR/StepperController/wiki/KiP-3.3-Hardware-Introduction) 
