@@ -8,6 +8,5 @@
   * [Stepper Motors](https://github.com/GowanR/StepperController/wiki/Stepper-Motors)
   * [Stepper Driver Carriers](https://github.com/GowanR/StepperController/wiki/Stepper-Drive-Carriers)
   * [KiP 3.3 Firmware Usage](https://github.com/GowanR/StepperController/wiki/KiP-3.3-Firmware-Usage)
-    * [Motor Usage by Example](https://github.com/GowanR/StepperController/wiki/KiP-Motor-Usage-By-Example)
-    * [Micro-stepping Example](https://github.com/GowanR/StepperController/wiki/KiP-Microstepping-Example)
+    * [Controlling Motors With Board Wrapper](https://github.com/GowanR/StepperController/wiki/KiP-Motor-Usage-By-Example)
     * [I2C Bus Usage](https://github.com/GowanR/StepperController/wiki/KiP-I2C-Bus-Usage)
