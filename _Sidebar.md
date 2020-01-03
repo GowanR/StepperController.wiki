@@ -6,7 +6,6 @@
 * [Hardware (KiP 3.3)](https://github.com/GowanR/StepperController/wiki/KiP-3.3-Hardware-Introduction)
   * [KiP 3.3 Pinout](https://github.com/GowanR/StepperController/wiki/KiP-3.3-Pinout)
   * [Stepper Motors](https://github.com/GowanR/StepperController/wiki/Stepper-Motors)
-  * [Stepper Driver Carriers](https://github.com/GowanR/StepperController/wiki/Stepper-Drive-Carriers)
   * [KiP 3.3 Firmware Usage](https://github.com/GowanR/StepperController/wiki/KiP-3.3-Firmware-Usage)
     * [Controlling Motors With Board Wrapper](https://github.com/GowanR/StepperController/wiki/KiP-Motor-Usage-By-Example)
     * [I2C Bus Usage](https://github.com/GowanR/StepperController/wiki/KiP-I2C-Bus-Usage)
