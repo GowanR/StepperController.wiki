@@ -10,35 +10,35 @@ This information is not directly relevant unless you are modifying the firmware 
  
 ## Stepper Driver 0 Pins
 
-| Function | Pin |
-|----------|-----|
-| STEP0    | D22 |
-| DIR0     | D23 |
-| !SLEEP0  | D24 |
-| MS1      | D10 |
-| MS2      | D11 |
-| MS3      | D12 |
+| Function | Arduino Pin | AVR Pin |
+|----------|-------------|---------|
+| STEP0    | 22          | PA0     |
+| DIR0     | 23          | PA1     |
+| !SLEEP0  | 24          | PA2     |
+| MS1      | 10          | PB4     |
+| MS2      | 11          | PB5     |
+| MS3      | 12          | PB6     |
 
 ## Stepper Driver 1 Pins
 
-| Function | Pin |
-|----------|-----|
-| STEP1    | D25 |
-| DIR1     | D26 |
-| !SLEEP1  | D27 |
-| MS1      | D13 |
-| MS2      | D53 |
-| MS3      | D16 |
+| Function | Arduino Pin | AVR Pin |
+|----------|-------------|---------|
+| STEP1    | 25          | PA3     |
+| DIR1     | 26          | PA4     |
+| !SLEEP1  | 27          | PA5     |
+| MS1      | 13          | PB7     |
+| MS2      | 53          | PB0     |
+| MS3      | 16          | PH1     |
 
 ## Stepper Driver 2 Pins
 
-| Function | Pin |
-|----------|-----|
-| STEP2    | D28 |
-| DIR2     | D29 |
-| !SLEEP2  | D30 |
-| MS1      | D17 |
-| MS2      | D6  |
-| MS3      | D7  |
+| Function | Arduino Pin | AVR Pin |
+|----------|-------------|---------|
+| STEP2    | 28          | PA6     |
+| DIR2     | 29          | PA7     |
+| !SLEEP2  | 30          | PC7     |
+| MS1      | 17          | PH0     |
+| MS2      | 6           | PH3     |
+| MS3      | 7           | PH4     |
 
 ***
